@@ -1,0 +1,22 @@
+{
+  "name": "manokshmi-mobileshop",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "test": "node --experimental-sqlite tools/test-adapter.mjs && node --experimental-sqlite tools/test-licence.mjs && node --experimental-sqlite tools/test-app.mjs && node tools/check-versions.mjs"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2",
+    "@tauri-apps/plugin-fs": "^2",
+    "@tauri-apps/plugin-process": "^2",
+    "@tauri-apps/plugin-sql": "^2",
+    "@tauri-apps/plugin-updater": "^2"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "jsdom": "^26"
+  }
+}
